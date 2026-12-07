@@ -20,5 +20,7 @@ jobs:
           git fetch origin master
       - id: show-diffs
         name: "Show diffs of the added and modified dataset tables"
+        env:
+          BRANCH: ${{github.head_ref || github.ref_name}}
         run: |
-          ./scripts/generate_previous_tables_from_master.sh ${{github.head_ref || github.ref_name}}
+          ./scripts/generate_previous_tables_from_master.sh "$BRANCH"
