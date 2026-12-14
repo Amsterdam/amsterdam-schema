@@ -14,7 +14,7 @@
     "klimaat"
   ],
   "dateCreated": "2026-11-19T00:00:00+01:00",
-  "dateModified": "2026-11-19T00:00:00+01:00",
+  "dateModified": "2026-12-15T00:00:00+01:00",
   "license": "CC BY-NC",
   "publisher": {
     "$ref": "publishers/DPDZ"
@@ -32,8 +32,8 @@
     "v0": {
       "status": "under_development",
       "enableAPI": true,
-      "version": "0.0.2",
-      "releaseDate": "2026-11-23",
+      "version": "0.0.3",
+      "releaseDate": "2026-12-15",
       "exports": [
         {
           "name": "CO2-monitor",
@@ -45,7 +45,8 @@
             "openbaar"
           ],
           "tables": [
-            "emissieInventaris"
+            "emissieInventaris",
+            "globalWarmingPotentials"
           ]
         }
       ],
@@ -53,6 +54,10 @@
         {
           "id": "emissieInventaris",
           "$ref": "emissieInventaris/v0"
+        },
+        {
+          "id": "globalWarmingPotentials",
+          "$ref": "globalWarmingPotentials/v0"
         }
       ]
     }
