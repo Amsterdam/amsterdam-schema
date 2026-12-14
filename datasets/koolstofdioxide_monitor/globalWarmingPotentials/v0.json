@@ -3,7 +3,7 @@
   "type": "table",
   "version": "0.0.1",
   "status": "under_development",
-  "provenance": "Deze tabel is gebaseerd op de IPCC Global Warming Potential Values, zoals gegeven op ghgprotocol.org",
+  "provenance": "Deze tabel is gebaseerd op de IPCC Global Warming Potential waarden, zoals gegeven op ghgprotocol.org",
   "schema": {
     "$schema": "http://json-schema.org/draft-07/schema#",
     "type": "object",
@@ -22,16 +22,6 @@
         "title": "GWP ID",
         "description": "Identificatiecode van een Global Warming Potential (GWP) waarde in een bepaald IPCC Assessment Report (AR)."
       },
-      "ipccRapport": {
-        "type": "string",
-        "title": "IPCC rapport",
-        "description": "IPCC Assessment Report (AR)."
-      },
-      "bronUrl": {
-        "type": "string",
-        "title": "Bron URL",
-        "description": "URL van het bestand waaruit de IPCC Global Warming Potential Values afkomstig zijn."
-      },
       "stof": {
         "type": "string",
         "title": "Chemische naam",
@@ -45,12 +35,22 @@
       "gwp": {
         "type": "string",
         "title": "Global Warming Potential",
-        "description": "De Global Warming Potential van het uitgestoten broeikasgas in kg CO₂-equivalent per kg stof"
+        "description": "De Global Warming Potential van het uitgestoten broeikasgas in kg CO₂-equivalent per kg stof. Let op: bevat ook waarden als '<1' en '>17340'."
       },
       "groep": {
         "type": "string",
         "title": "Groep",
         "description": "De groepsindeling van het uitgestoten broeikasgas."
+      },
+      "ipccRapport": {
+        "type": "string",
+        "title": "IPCC rapport",
+        "description": "IPCC Assessment Report (AR)."
+      },
+      "bronUrl": {
+        "type": "string",
+        "title": "Bron URL",
+        "description": "URL van het bestand waaruit de IPCC Global Warming Potential waarden afkomstig zijn."
       }
     }
   }
