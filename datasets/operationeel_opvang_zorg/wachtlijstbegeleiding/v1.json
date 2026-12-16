@@ -1,0 +1,133 @@
+{
+    "id": "wachtlijstbegeleiding",
+    "title": "Wachtlijstbegeleiding",
+    "description": "Beschrijving voor wachtlijstbegeleiding",
+    "shortname": "kortenaamvoortechnischetabelnamendieanderstelangzijnindedatabase",
+    "enableAPI": false,
+    "type": "table",
+    "version": "1.0.0",
+    "status": "under_development",
+    "schema": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "additionalProperties": false,
+        "identifier": [
+            "bsn",
+            "datumStartProcesstap",
+            "procesfaseOpvang",
+            "productCode",
+            "voorziening",
+            "voorzieningsoort",
+            "zorgaanbieder",
+            "datumExportTrajectus"
+        ],
+        "required": [
+            "schema",
+            "clientTrajectusId",
+            "clientZorgnedId",
+            "naamClient",
+            "datumGeboortedatumClient",
+            "bsn",
+            "datumStartProcesstap",
+            "procesfaseOpvang",
+            "opvangketen",
+            "opvangsoort",
+            "clusterOpvang",
+            "productCode",
+            "voorziening",
+            "voorzieningsoort",
+            "zorgaanbieder",
+            "datumExportTrajectus"
+        ],
+        "display": "clientTrajectusId",
+        "properties": {
+            "schema": {
+                "$ref": "https://schemas.data.amsterdam.nl/schema@v4.0.0#/definitions/schema"
+            },
+            "clientTrajectusId": {
+                "type": "string",
+                "title": "Client trajectus id",
+                "description": "Unieke cliëntidentificatie uit de bron Trajectus."
+            },
+            "clientZorgnedId": {
+                "type": "string",
+                "title": "Client zorgned id",
+                "description": "Unieke cliëntidentificatie uit de bron ZorgNed."
+            },
+            "naamClient": {
+                "type": "string",
+                "title": "Naam client",
+                "description": "Beschrijving voor NAAM_CLIENT"
+            },
+            "datumGeboortedatumClient": {
+                "type": "string",
+                "format": "date",
+                "title": "Datum geboortedatum client",
+                "description": "Beschrijving voor DATUM_GEBOORTEDATUM_CLIENT"
+            },
+            "bsn": {
+                "type": "string",
+                "title": "Bsn",
+                "description": "Burgerservicenummer van de cliënt. Dit is een gevoelig persoonsgegeven."
+            },
+            "datumStartProcesstap": {
+                "type": "string",
+                "format": "date",
+                "title": "Datum start processtap",
+                "description": "Kalenderdatum waarop het record betrekking heeft."
+            },
+            "datumEindProcesstap": {
+                "type": "string",
+                "format": "date",
+                "title": "Datum eind processtap",
+                "description": "Kalenderdatum waarop het record betrekking heeft."
+            },
+            "procesfaseOpvang": {
+                "type": "string",
+                "title": "Procesfase opvang",
+                "description": "De fase van het proces waarin het opvangtraject zich bevindt."
+            },
+            "opvangketen": {
+                "type": "string",
+                "title": "Opvangketen",
+                "description": "Naam van de opvangketen."
+            },
+            "opvangsoort": {
+                "type": "string",
+                "title": "Opvangsoort",
+                "description": "De opvangsoort."
+            },
+            "clusterOpvang": {
+                "type": "string",
+                "title": "Cluster opvang",
+                "description": "Beschrijving voor CLUSTER_OPVANG"
+            },
+            "productCode": {
+                "type": "string",
+                "title": "Product code",
+                "description": "Beschrijving voor PRODUCT_CODE"
+            },
+            "voorziening": {
+                "type": "string",
+                "title": "Voorziening",
+                "description": "Beschrijving voor VOORZIENING"
+            },
+            "voorzieningsoort": {
+                "type": "string",
+                "title": "Voorzieningsoort",
+                "description": "Beschrijving voor VOORZIENINGSOORT"
+            },
+            "zorgaanbieder": {
+                "type": "string",
+                "title": "Zorgaanbieder",
+                "description": "Naam van de zorgaanbieder."
+            },
+            "datumExportTrajectus": {
+                "type": "string",
+                "format": "date",
+                "title": "Datum export trajectus",
+                "description": "Beschrijving voor DATUM_EXPORT_TRAJECTUS"
+            }
+        }
+    }
+}
