@@ -1,0 +1,82 @@
+{
+  "id": "dataproducts",
+  "type": "table",
+  "version": "1.0.0",
+  "status": "stable",
+  "schema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": false,
+    "identifier": "id",
+    "required": [
+      "schema"
+    ],
+    "display": "id",
+    "properties": {
+      "schema": {
+        "$ref": "https://schemas.data.amsterdam.nl/schema@v4.2.0#/definitions/schema"
+      },
+      "id": {
+        "title": "id",
+        "type": "integer",
+        "description": "Identifier of a dataproduct."
+      },
+      "name": {
+        "title": "name",
+        "type": "string",
+        "description": "Name of a dataproduct.,"
+      },
+      "description": {
+        "title": "description",
+        "type": "string",
+        "description": ""
+      },
+      "type": {
+        "title": "type",
+        "type": "",
+        "description": "Type of a dataproduct."
+      },
+      "owner": {
+        "title": "owner",
+        "type": "string",
+        "description": "Owner of a dataproduct."
+      },
+      "themes": {
+        "title": "themes",
+        "type": null,
+        "description": "List of theme acronyms to which a dataproduct belongs.",
+        "items": {}
+      },
+      "isGeo": {
+        "title": "is_geo",
+        "type": "boolean",
+        "description": "Indication of a geo dataproduct."
+      },
+      "schemaUrl": {
+        "title": "schema_url",
+        "type": "string",
+        "description": "Reference link to the schema of a dataproduct."
+      },
+      "publicationStatus": {
+        "title": "publication_status",
+        "type": "string",
+        "description": "Status of publication of a dataproduct, either 'P' for published or 'C' for concept."
+      },
+      "contractCount": {
+        "title": "contract_count",
+        "type": "integer",
+        "description": "Amount of datacontracts belonging to a dataproduct."
+      },
+      "teamId": {
+        "title": "team_id",
+        "type": "integer",
+        "description": "Identifier of the team that maintains a dataproduct."
+      },
+      "depricated": {
+        "title": "depricated",
+        "type": "boolean",
+        "description": "Indication of a dataproduct that has been depricated."
+      }
+    }
+  }
+}
