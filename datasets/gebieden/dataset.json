@@ -32,6 +32,21 @@
           "tables": "*"
         },
         {
+          "name": "bebouwdekommen",
+          "filetypes": [
+            "csv",
+            "gpkg",
+            "geojson",
+            "jsonl"
+          ],
+          "scopes": [
+            "openbaar"
+          ],
+          "tables": [
+            "bebouwdekommen"
+          ]
+        },
+        {
           "name": "bouwblokken",
           "filetypes": [
             "csv",
@@ -153,6 +168,10 @@
         }
       ],
       "tables": [
+        {
+          "id": "bebouwdekommen",
+          "$ref": "bebouwdekommen/v1"
+        },
         {
           "id": "bouwblokken",
           "$ref": "bouwblokken/v1"
