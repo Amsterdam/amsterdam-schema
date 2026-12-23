@@ -16,7 +16,7 @@
       "status": "stable",
       "enableAPI": true,
       "enableGeosearch": true,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "exports": [
         {
           "name": "compleet",
@@ -30,6 +30,21 @@
             "openbaar"
           ],
           "tables": "*"
+        },
+        {
+          "name": "bebouwdekommen",
+          "filetypes": [
+            "csv",
+            "gpkg",
+            "geojson",
+            "jsonl"
+          ],
+          "scopes": [
+            "openbaar"
+          ],
+          "tables": [
+            "bebouwdekommen"
+          ]
         },
         {
           "name": "bouwblokken",
@@ -154,6 +169,10 @@
       ],
       "tables": [
         {
+          "id": "bebouwdekommen",
+          "$ref": "bebouwdekommen/v1"
+        },
+        {
           "id": "bouwblokken",
           "$ref": "bouwblokken/v1"
         },
@@ -220,10 +239,6 @@
         {
           "id": "stedelijkgebiedprojectofbelangen",
           "$ref": "stedelijkgebiedprojectofbelangen/v1"
-        },
-        {
-          "id": "grootstedelijkeProjecten",
-          "$ref": "grootstedelijkeprojecten/v1"
         }
       ]
     }
