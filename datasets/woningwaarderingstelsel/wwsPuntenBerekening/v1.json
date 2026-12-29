@@ -14,6 +14,7 @@
       "votIdentificatie"
     ],
     "display": "votIdentificatie",
+    "mainGeometry": "geometrie",
     "properties": {
       "schema": {
         "$ref": "https://schemas.data.amsterdam.nl/schema@v4.0.0#/definitions/schema"
@@ -115,6 +116,20 @@
         "type": "number",
         "multipleOf": 0.01,
         "description": "De maximale huurprijsoverschrijding op basis van de WWS-puntenschatting en de huurprijsgrenzen van de Wet betaalbare huur."
+      },
+      "vergunningsaanvraagDatumAfgehandeld": {
+        "type": "string",
+        "format": "date",
+        "description": "De datum waarop de huisvestingsvergunningsaanvraag is afgehandeld in het zaaksysteem VGS."
+      },
+      "vergunningsaanvraagStatus": {
+        "type": "string",
+        "description": "De status van de huisvestingsvergunningsaanvraag in het zaaksysteem VGS."
+      },
+      "geometrie": {
+        "$ref": "https://geojson.org/schema/Point.json",
+        "title": "Geometrie",
+        "description": "Vorm en ligging van het object in het stelsel van de Rijksdriehoekmeting (RD)"
       }
     }
   }
