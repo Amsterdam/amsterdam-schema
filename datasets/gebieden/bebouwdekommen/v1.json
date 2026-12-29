@@ -1,0 +1,51 @@
+{
+  "id": "bebouwdekommen",
+  "type": "table",
+  "version": "1.0.0",
+  "status": "stable",
+  "description": "Een bebouwde kom is een door de overheid aangewezen gebied met veel bebouwing waar strengere en andere (verkeers)regels gelden dan erbuiten",
+  "schema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": false,
+    "mainGeometry": "geometrie",
+    "identifier": [
+      "identificatie"
+    ],
+    "required": [
+      "schema",
+      "identificatie"
+    ],
+    "display": "naam",
+    "properties": {
+      "schema": {
+        "$ref": "https://schemas.data.amsterdam.nl/schema@v4.0.0#/definitions/schema"
+      },
+      "identificatie": {
+        "type": "string",
+        "title": "Object ID",
+        "description": "Uniek identificerend kenmerk voor het object dat onveranderlijk is zolang het object bestaat"
+      },
+      "naam": {
+        "type": "string",
+        "title": "Object naam",
+        "description": "Officiële naam van de bebouwde kom"
+      },
+      "binnenAmsterdam": {
+        "type": "boolean",
+        "title": "Indicatie binnen gemeente",
+        "description": "Indicatie of de betreffende bebouwde kom (voor meer dan 50%) binnen de gemeente Amsterdam ligt"
+      },
+      "typeBebouwdekom": {
+        "type": "string",
+        "title": "Bebouwde kom type",
+        "description": "Het soort bebouwde kom"
+      },
+      "geometrie": {
+        "$ref": "https://geojson.org/schema/MultiPolygon.json",
+        "title": "Geometrie",
+        "description": "Vorm en ligging van het object in het stelsel van de Rijksdriehoekmeting (RD)"
+      }
+    }
+  }
+}
